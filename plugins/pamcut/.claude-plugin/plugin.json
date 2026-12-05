@@ -5,7 +5,8 @@
   "description": "Make and edit Pamcut map videos through the Pamcut MCP server.",
   "author": {
     "name": "Pamcut",
-    "url": "https://pamcut.com"
+    "url": "https://pamcut.com",
+    "email": "hello@pamcut.com"
   },
   "homepage": "https://pamcut.com",
   "repository": "https://github.com/duckvhuynh/pamcut-plugin",
@@ -17,5 +18,7 @@
     "animation",
     "mcp"
   ],
-  "privacyPolicyUrl": "https://pamcut.com/privacy"
+  "privacyPolicyUrl": "https://pamcut.com/privacy",
+  "supportUrl": "mailto:hello@pamcut.com",
+  "termsOfServiceUrl": "https://pamcut.com/terms"
 }

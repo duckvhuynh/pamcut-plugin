@@ -45,5 +45,6 @@ See the [privacy policy](https://pamcut.com/privacy) and [terms](https://pamcut.
 
 ## Support
 
-Help: [pamcut.com/help](https://pamcut.com/help). Issues with this plugin:
+Email [hello@pamcut.com](mailto:hello@pamcut.com) for support, privacy questions and data requests. Guides:
+[pamcut.com/help](https://pamcut.com/help). Issues with this plugin:
 [github.com/duckvhuynh/pamcut-plugin/issues](https://github.com/duckvhuynh/pamcut-plugin/issues).

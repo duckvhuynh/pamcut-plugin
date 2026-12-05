@@ -1,7 +1,8 @@
 {
   "name": "pamcut",
   "owner": {
-    "name": "Pamcut"
+    "name": "Pamcut",
+    "email": "hello@pamcut.com"
   },
   "plugins": [
     {
