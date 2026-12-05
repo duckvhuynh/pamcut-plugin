@@ -1,0 +1,14 @@
+{
+  "name": "pamcut",
+  "owner": {
+    "name": "Pamcut"
+  },
+  "plugins": [
+    {
+      "name": "pamcut",
+      "source": "./plugins/pamcut",
+      "description": "Make and edit Pamcut map videos through the Pamcut MCP server."
+    }
+  ],
+  "description": "Pamcut map videos for Claude Code: the pamcut skill plus the Pamcut MCP server."
+}

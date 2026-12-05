@@ -1,0 +1,21 @@
+{
+  "name": "pamcut",
+  "displayName": "Pamcut",
+  "version": "0.1.0+774b3d18",
+  "description": "Make and edit Pamcut map videos through the Pamcut MCP server.",
+  "author": {
+    "name": "Pamcut",
+    "url": "https://pamcut.com"
+  },
+  "homepage": "https://pamcut.com",
+  "repository": "https://github.com/duckvhuynh/pamcut-plugin",
+  "license": "MIT",
+  "keywords": [
+    "map",
+    "video",
+    "travel-route",
+    "animation",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://pamcut.com/privacy"
+}

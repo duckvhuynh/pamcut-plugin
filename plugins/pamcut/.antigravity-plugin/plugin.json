@@ -1,0 +1,7 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "pamcut",
+  "displayName": "Pamcut",
+  "version": "0.1.0+90d26518",
+  "description": "Make and edit Pamcut map videos through the Pamcut MCP server."
+}

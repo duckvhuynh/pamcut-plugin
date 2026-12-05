@@ -1,0 +1,20 @@
+{
+  "name": "pamcut",
+  "interface": {
+    "displayName": "Pamcut"
+  },
+  "plugins": [
+    {
+      "name": "pamcut",
+      "source": {
+        "source": "local",
+        "path": "./plugins/pamcut"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Creativity"
+    }
+  ]
+}

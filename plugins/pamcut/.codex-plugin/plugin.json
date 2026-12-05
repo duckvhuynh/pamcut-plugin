@@ -1,0 +1,11 @@
+{
+  "name": "pamcut",
+  "version": "0.1.0+774b3d18",
+  "description": "Make and edit Pamcut map videos through the Pamcut MCP server.",
+  "mcpServers": "./codex.mcp.json",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Pamcut",
+    "shortDescription": "Make map videos with Pamcut"
+  }
+}

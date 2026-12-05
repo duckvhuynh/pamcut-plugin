@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "pamcut": {
+      "serverUrl": "https://app.pamcut.com/api/mcp"
+    }
+  }
+}
