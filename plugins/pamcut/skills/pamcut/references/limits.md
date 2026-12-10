@@ -1,7 +1,5 @@
 # Limits
 
-The same values as `reference_get` topic `limits`.
-
 Limits (LIMITS)
 - minDurationFrames: 150
 - maxDurationFrames: unlimited

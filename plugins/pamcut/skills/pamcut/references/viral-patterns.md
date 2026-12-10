@@ -2,8 +2,8 @@ Viral patterns: editing techniques learned from viral map videos
 These cards come from a frame-by-frame review of 268 short map videos that did well on Vietnamese TikTok: 141
 property-location videos, 69 geography and history lessons, 39 map-fact shorts for creator channels, and a few
 planning, news and business maps. They describe how the edits are built, not what the videos claim: a boundary,
-figure, distance or plan seen in a reference video is never a fact for yours. Each audience playbook (topic "routing"
-says which) names the cards it uses; read only those. Recipe ids (R..) are in topic "recipes"; check catalog_list
+figure, distance or plan seen in a reference video is never a fact for yours. Each audience playbook ([routing.md](routing.md)
+says which) names the cards it uses; read only those. Recipe ids (R..) are in [recipes.md](recipes.md); check catalog_list
 before using a preset, style or transition id.
 
 ## How to read a card
@@ -57,7 +57,7 @@ local chapters.
 When: any video that visits several places or scales.
 Build: write the home pose once (setCameraKeyframe), leave it with flyIn, come back with pullOut, then flyIn to the
 next place; reuse the exact centre, zoom, pitch and bearing every time you return.
-Watch: give each arrival 1.5 s to settle before its label; between far-apart places pull out first (topic "style").
+Watch: give each arrival 1.5 s to settle before its label; between far-apart places pull out first ([style.md](style.md)).
 
 ### V07 — Title-slot chapters on a locked pose
 Seen: in lessons about names, dynasties, eras and phases: the camera holds and only a "Name – year" headline with a
@@ -133,7 +133,7 @@ When: any site or parcel on satellite imagery.
 Build: R05 perimeter draw and fill, then setLayerAnimationKey to lower the fill opacity (R31 for a status colour,
 R29 for a running border light).
 Watch: draw the parcel only from geometry the user supplies; otherwise a centre pin, or a schematic labelled
-"Minh họa" (topic "social-explainer", Section 7).
+"Minh họa" ([social-explainer.md](social-explainer.md), Section 7).
 
 ### V16 — Lot board near overhead
 Seen: in more than one property video in four: cells, lot numbers and edge dimensions on a near top-down view.
@@ -159,7 +159,7 @@ Seen: every long explainer keeps a two-line headline locked in the top zone: a w
 payoff word; a separate subtitle band sits below the subject.
 When: any 9:16 explainer, lesson or news short.
 Build: R20 two-tone headline in the title zone, R35 scrim over bright imagery, R43 captions or R25 boxed caption in
-the caption zone (topic "social-explainer", Sections 3–4 for zones and sizes).
+the caption zone ([social-explainer.md](social-explainer.md), Sections 3–4 for zones and sizes).
 Watch: two title colours at most; Vietnamese diacritics need size and contrast (no thin weights over streets).
 
 ### V19 — Cards in negative space
@@ -191,8 +191,8 @@ Watch: same metric definition and unit for every case; colours are categories, n
 Seen: long property videos and news reports break dense map chapters with clean footage, photos or renders, then
 rebuild the map.
 When: between chapters, or as evidence after a claim.
-Build: retime the map layers out, addMedia the user's footage or photos (topic "assets"), or bind graphics to it
-with a track the user made (topic "tracking"); come back to the same map pose.
+Build: retime the map layers out, addMedia the user's footage or photos ([assets.md](assets.md)), or bind graphics to it
+with a track the user made ([tracking.md](tracking.md)); come back to the same map pose.
 Watch: the agent cannot see or make footage: ask for it, never promise it.
 
 ### V23 — Long link with a labelled distance

@@ -1,8 +1,8 @@
 Playbook: Quy hoạch và dự án (planning and public works)
 For people who explain a public project to viewers who do not read drawings: metro lines, expressways, ring roads,
-bridges, ports, airports, zoning and merged wards. Builds on the explainer templates (topic "social-explainer") and
+bridges, ports, airports, zoning and merged wards. Builds on the explainer templates ([social-explainer.md](social-explainer.md)) and
 the planning, zoning and document-card habits seen in the reference videos; cards V.. are in topic
-"viral-patterns", recipes R.. in topic "recipes".
+"viral-patterns", recipes R.. in [recipes.md](recipes.md).
 
 ## Who watches and what they need
 
@@ -14,9 +14,9 @@ separate approved from proposed by line style and colour.
 
 - A 30 s 9:16 explainer from the matching built-in project template when one fits (below): it fixes frame, length and
   look, so ask only its required inputs. Otherwise 9:16 30–60 s for social, 16:9 60–90 s for a briefing or a meeting.
-- Look: dark satellite (R01) with the semantic palette of topic "social-explainer" Section 5; blueprint for a
+- Look: dark satellite (R01) with the semantic palette of [social-explainer.md](social-explainer.md) Section 5; blueprint for a
   technical feel.
-- Five beats Hook → Context → Data → Caveat → CTA (topic "social-explainer", Sections 1–2). The caveat card is always
+- Five beats Hook → Context → Data → Caveat → CTA ([social-explainer.md](social-explainer.md), Sections 1–2). The caveat card is always
   required.
 
 ## Ask for (only what the request leaves out)
@@ -30,7 +30,7 @@ separate approved from proposed by line style and colour.
 
 - A line (metro, expressway, ring road): built-in project "Tuyến hạ tầng" (R53).
 - An airport and its connections: built-in project "Sân bay và kết nối" (R54).
-Composed by hand (other frames or lengths): follow topic "social-explainer" Section 2.1 or 2.2. Proposed sections
+Composed by hand (other frames or lengths): follow [social-explainer.md](social-explainer.md) Section 2.1 or 2.2. Proposed sections
 dashed (R23), active ones solid; schedule as a milestone timeline (R32); catchment rings around stations (R08, V14).
 For an explainer about why a crossing is hard (a strait, a river), add a cross-section image the user supplies
 (R39) and a decision frame at the end ("cầu hay hầm?", V10).
@@ -38,7 +38,7 @@ For an explainer about why a crossing is hard (a strait, a river), add a cross-s
 ## P2 — Zoning, wards and planning areas: quy hoạch phân khu, sáp nhập
 
 - A ward or zone: built-in project "Quy hoạch phường/khu" (R55); for a ward that no longer exists after the July 2025
-  merger, follow topic "social-explainer" Section 0 (vn-legacy, and say so in the video).
+  merger, follow [social-explainer.md](social-explainer.md) Section 0 (vn-legacy, and say so in the video).
 Composed by hand: fixed frame, cycle the active zone (V09) with R47, dim the rest (R22), a facts card in a fixed slot
 (R25 or R33 status rows); a merger staged as "A + B + C" in distinct colours, then the merged unit in one colour;
 document cards over empty space (V19). Status changes on the same polygon (R31).
@@ -46,7 +46,7 @@ document cards over empty space (V19). Status changes on the same polygon (R31).
 ## P3 — A site or works on location
 
 The site of a station, an interchange or a works area: V03 descent, V12 access before the site, V15 fill then
-outline. Footage of the works site with graphics glued to it needs a track the user makes (topic "tracking").
+outline. Footage of the works site with graphics glued to it needs a track the user makes ([tracking.md](tracking.md)).
 
 ## P4 — Comparisons and figures
 
@@ -62,5 +62,5 @@ without geometry, draw a schematic labelled "Hướng tuyến & ranh giới mang
 
 ## Check before showing
 
-Topic "social-explainer", Section 8 (Gates A and B), plus: proposed and active elements look different in every frame
+[social-explainer.md](social-explainer.md), Section 8 (Gates A and B), plus: proposed and active elements look different in every frame
 they share; the caveat card is readable for its whole hold.

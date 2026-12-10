@@ -1,7 +1,7 @@
 Playbook: Tin tức và truyền thông (news and media)
 For newsrooms, bulletin producers and news channels: storm tracks, floods, landslides, accidents, the chronology of an
 event, map graphics for a report. Builds on the event and chronology habits of the reference videos; cards V.. are in
-topic "viral-patterns", recipes R.. in topic "recipes".
+[viral-patterns.md](viral-patterns.md), recipes R.. in [recipes.md](recipes.md).
 
 ## Who watches and what they need
 
@@ -46,7 +46,7 @@ nearest landmark or road for orientation, the source and time line. 10–20 s; i
 ## N3 — Context graphics: hạ tầng, số liệu, giải thích
 
 Background for a story: the road or bridge involved (R30 on a dimmed base, V11), figures by region (R20, R47), a
-before/after on the same geometry (R31 status colours). Follow the matching sections of topic "playbook-planning" or
+before/after on the same geometry (R31 status colours). Follow the matching sections of [playbook-planning.md](playbook-planning.md) or
 "playbook-education" for the build, with this playbook's source rules.
 
 ## Truthfulness for this audience

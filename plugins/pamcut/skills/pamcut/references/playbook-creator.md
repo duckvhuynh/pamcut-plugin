@@ -1,7 +1,7 @@
 Playbook: Nhà sáng tạo nội dung (content creator)
 For people growing a channel: travel vlog maps, documentary maps and map-fact shorts for TikTok, Reels and YouTube
 Shorts. Learned from 39 viral map-fact shorts plus the openings and endings of the lesson and property videos; cards
-V.. are in topic "viral-patterns", recipes R.. in topic "recipes".
+V.. are in [viral-patterns.md](viral-patterns.md), recipes R.. in [recipes.md](recipes.md).
 
 ## Who watches and what they need
 
@@ -36,7 +36,7 @@ number or a striking highlight), change something every 2.5–4.5 s, and end whe
 | Close | 41–45 s | back on the first frame or the best stop | V10 |
 
 Built-in start: scenes "Hành trình A → B" or "Hành trình 3 điểm". A traveller (catalog traveller) on the route
-reads well for road trips. Road legs use profile driving; flights profile flight; boat legs profile manual. Legs longer than 950 km need a stop in between (topic "operations", addRoute).
+reads well for road trips. Road legs use profile driving; flights profile flight; boat legs profile manual. Legs longer than 950 km need a stop in between ([operations.md](operations.md), addRoute).
 
 ## C2 — Map-fact explainer and comparison: video kiến thức bản đồ
 
@@ -62,7 +62,7 @@ from the user's table (addDataset) or the scene "Trình diễn dữ liệu".
 ## C5 — Footage: bản đồ chen giữa cảnh quay
 
 The map is a short chapter between the user's clips: 3–6 s locator (fly in, pin, title) before each new place. Graphics
-on the footage itself need a track the user makes (topic "tracking").
+on the footage itself need a track the user makes ([tracking.md](tracking.md)).
 
 ## Truthfulness for this audience
 
@@ -73,4 +73,4 @@ cannot confirm is asked, not guessed. Do not copy another channel's look, end ca
 
 - The hook is fully on screen by 1 s and readable at phone size.
 - Something changes every 2.5–4.5 s; no hold without a reason longer than 5 s.
-- Text sits inside the platform safe area (topic "social-explainer", Section 3).
+- Text sits inside the platform safe area ([social-explainer.md](social-explainer.md), Section 3).

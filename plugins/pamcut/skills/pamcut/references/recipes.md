@@ -1488,7 +1488,7 @@ This demonstrates a visual colour transition only. Supply the actual status and 
 
 Inspect frame 45 as an in-progress transition and frame 90 as the settled state. A banded border uses `channel:"strokeBand",id:<band id>` instead of scalar strokeColor; gradient stops use `gradient.fillColor` plus their stop id.
 
-Legacy tracked text on footage (`textPlacement: "video"` with `videoTrack.samples`) keeps working; never invent its samples. For new work glue layers to a planar track the user made in the editor (see "Graphics on footage (E4)" below, R48–R52) or to a 3D camera track they imported (see "Graphics in the 3D scene of footage (E5)", R58–R62), and reference_get topic tracking.
+Legacy tracked text on footage (`textPlacement: "video"` with `videoTrack.samples`) keeps working; never invent its samples. For new work glue layers to a planar track the user made in the editor (see "Graphics on footage (E4)" below, R48–R52) or to a 3D camera track they imported (see "Graphics in the 3D scene of footage (E5)", R58–R62), and [tracking.md](tracking.md).
 
 ## Presentation (E6)
 
@@ -1785,7 +1785,7 @@ Check the first and last transition frames against each scene and the fully cove
 {"/layers/0/type":"narration","/layers/0/captions/mode":"karaoke","/layers/0/captions/background":"box","/layers/0/captions/maxLines":2}
 ```
 
-Generate the audio with `narration_generate`, then check Vietnamese wrapping and word timing in the preview.
+The user generates the audio in the editor's narration panel, then checks Vietnamese wrapping and word timing there.
 
 ## Extruded regions (E2)
 
@@ -1899,7 +1899,7 @@ For regions grouped with `groupLayers`, pass `groupId` (from its `createdIds`) i
 
 ## Graphics on footage (E4)
 
-These recipes need editor 0.1.5 or newer (`catalog_list` kind `tracking-mode`). They run on a project where the user has already made a planar track in the editor ("Bám vào mặt phẳng"); you cannot make one. Read it first with `document_get` sections `["tracks"]` and replace the example ids: `trackId` `eeeeeeee-eeee-4eee-8eee-eeeeeeeeeee1` is the track's `id`, and `eeeeeeee-eeee-4eee-8eee-eeeeeeeeeee2` the screen video clip that plays its `videoAssetId`. The example track follows a 1920×1080 source whose `referenceQuad` is `[[480,270],[1440,270],[1728,972],[192,972]]`, which is `[[0.25,0.25],[0.75,0.25],[0.9,0.9],[0.1,0.9]]` in `[u, v]` (pixels divided by `sourceSize`); its clip and tracked range cover frames 0–300, and it has 20 lost frames and a geo calibration. The footage is a local file: previews show a slate in its place with the graphics on top (see topic tracking).
+These recipes need editor 0.1.5 or newer (`catalog_list` kind `tracking-mode`). They run on a project where the user has already made a planar track in the editor ("Bám vào mặt phẳng"); you cannot make one. Read it first with `document_get` sections `["tracks"]` and replace the example ids: `trackId` `eeeeeeee-eeee-4eee-8eee-eeeeeeeeeee1` is the track's `id`, and `eeeeeeee-eeee-4eee-8eee-eeeeeeeeeee2` the screen video clip that plays its `videoAssetId`. The example track follows a 1920×1080 source whose `referenceQuad` is `[[480,270],[1440,270],[1728,972],[192,972]]`, which is `[[0.25,0.25],[0.75,0.25],[0.9,0.9],[0.1,0.9]]` in `[u, v]` (pixels divided by `sourceSize`); its clip and tracked range cover frames 0–300, and it has 20 lost frames and a geo calibration. The footage is a local file: previews show a slate in its place with the graphics on top (see [tracking.md](tracking.md)).
 
 ### R48 — Glowing outline of the tracked parcel
 

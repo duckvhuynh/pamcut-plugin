@@ -1,7 +1,7 @@
 Playbook: Giáo dục (education)
 For teachers, tutors and education channels: geography and history lessons that students can see on a map, shown in
 class or posted as study shorts. Learned mostly from 69 viral geography and history lessons; cards V.. are in topic
-"viral-patterns", recipes R.. in topic "recipes".
+"viral-patterns", recipes R.. in [recipes.md](recipes.md).
 
 ## Who watches and what they need
 
@@ -16,7 +16,7 @@ stable map, and come back to the opening frame with the answer.
 - Look: satellite or outdoors for physical geography, light for clean maps, pencil or frank (paper) for history;
   check catalog_list map-style. Subject in red with a white edge, a second subject in gold or cyan, neighbours neutral.
 - Text: a two-line question headline in the title zone, one short caption line; the user's language. Narration is
-  welcome (topic "narration"); captions on (R43) for classrooms without sound.
+  welcome ([narration.md](narration.md)); captions on (R43) for classrooms without sound.
 - Ending: the opening frame again with the answer (V10), optionally a review question for students. No caveat card
   unless the lesson touches a current dispute, a plan or a forecast.
 
@@ -52,7 +52,7 @@ Vietnamese units): use the user's geometry or say the outline is today's.
 
 Two contrasting fills with the measure in the gap (V21), the same unit for both; a ranking one case at a time with a
 wide reset between cases. Data from a table the user gives: addDataset/addDataLayer or the scene "Trình diễn dữ liệu"
-(topic "operations").
+([operations.md](operations.md)).
 
 ## Truthfulness for this audience
 

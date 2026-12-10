@@ -1,6 +1,6 @@
 # Pamcut plugin for Claude Code, Codex and Antigravity
 
-The `pamcut` skill plus the Pamcut MCP server (https://app.pamcut.com/api/mcp), for making and editing
+The `pamcut` skill plus the Pamcut connector (https://app.pamcut.com/api/mcp/directory), for making and editing
 [Pamcut](https://pamcut.com) map videos from an AI agent. The plugin lives in [`plugins/pamcut`](plugins/pamcut);
 its [README](plugins/pamcut/README.md) explains what it does and what it sends.
 
@@ -23,5 +23,7 @@ files.
 
 ## Source
 
-The skill files are generated from the Pamcut API (the same text the MCP server serves through `reference_get`).
-Edit them there, not here.
+The skill files are generated from the Pamcut API with its directory profile: the text the directory connector
+serves, without voice generation, and with every topic linked to the file bundled here instead of loaded from the
+server. Edit them in the API, not here. The full package, with voice generation, is downloadable from Pamcut
+Settings, MCP.
