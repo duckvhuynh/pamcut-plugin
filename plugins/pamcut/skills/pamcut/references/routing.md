@@ -1,7 +1,7 @@
 Routing: decide who the video is for and what kind of video it is, before asking or building anything
 Read this topic first on every new video request. It tells you which audience playbook to read next (topics
 "playbook-estate", "playbook-creator", "playbook-planning", "playbook-marketing", "playbook-news",
-"playbook-education", "playbook-story") and which techniques to take from topic "viral-patterns". An edit to an
+"playbook-education", "playbook-story") and which techniques to take from [viral-patterns.md](viral-patterns.md). An edit to an
 existing project does not need routing again unless the user changes what the video is for.
 
 ## 1. Read the request for four signals
@@ -50,9 +50,9 @@ Tie-breaks seen most often:
 | planning | zoning, phases, approved vs proposed, a merged ward | project "Quy hoạch phường/khu" (R55) |
 | data | numbers placed on the map: rankings, networks, bars | scene "Trình diễn dữ liệu" |
 | event | something unfolding in time and place | scene "Dòng thời gian" + journey/region pieces |
-| explainer | a why/how question about geography, history or geopolitics | composed by hand from topic "viral-patterns" |
+| explainer | a why/how question about geography, history or geopolitics | composed by hand from [viral-patterns.md](viral-patterns.md) |
 | comparison | two places or projects side by side | project "So sánh hai dự án" (R56) |
-| footage | graphics glued to the user's own drone or phone footage | topic "tracking" (the user makes the track in the editor) |
+| footage | graphics glued to the user's own drone or phone footage | [tracking.md](tracking.md) (the user makes the track in the editor) |
 
 A video can have one secondary topic (an estate location video with an access route, a news event with a region).
 Keep one primary: it decides the beat sheet.
@@ -83,10 +83,10 @@ each playbook names its sections "E1 ...", "C1 ..." and so on.
   quy hoạch cho người xem?" Never send a separate message only to classify.
 - Ask for what the playbook lists as required for that section and nothing else; take the playbook's defaults for
   frame, length and look when the user leaves them open, and say which defaults you took.
-- When a built-in template fits, its frame, length and look are fixed (topic "social-explainer", Section 0): ask only
+- When a built-in template fits, its frame, length and look are fixed ([social-explainer.md](social-explainer.md), Section 0): ask only
   for its required inputs.
 - Facts are never routed or defaulted: numbers, dates, distances, prices, boundaries and project status come from the
-  user or a source they cite (topic "social-explainer", Section 7). The playbook says how strict each audience is.
+  user or a source they cite ([social-explainer.md](social-explainer.md), Section 7). The playbook says how strict each audience is.
 
 ## 6. Examples
 

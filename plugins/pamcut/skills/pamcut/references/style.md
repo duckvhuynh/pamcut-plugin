@@ -1,5 +1,5 @@
 Style: pacing, camera and map look for a good map video
-For catalog_list ids below, list the kind again before you use one; the catalog is the source of truth. Recipe ids point to topic "recipes".
+For catalog_list ids below, list the kind again before you use one; the catalog is the source of truth. Recipe ids point to [recipes.md](recipes.md).
 
 ## Defaults when the user leaves something open
 
@@ -19,7 +19,7 @@ For catalog_list ids below, list the kind again before you use one; the catalog 
 - Introduce at most two or three new things at once (a route, a marker and its label); bring the next one in when the
   previous one has landed.
 - End on a hold of 2-3 s on the destination or on the whole route, with the closing title.
-- With narration, the voice sets the pace: time the camera and the text to its segments (topic "narration").
+- With narration, the voice sets the pace: time the camera and the text to its segments ([narration.md](narration.md)).
 
 ## Camera
 
@@ -75,12 +75,12 @@ transition such as whip-pan or light-leak), and optionally mapTransitionFrames 1
 transition is set). setCameraKeyframe does not take these fields: set them with JSON Patch `add` on that keyframe
 (/camera/keyframes/<index>/stylePresetId, its index from document_get section camera; `replace` fails when the keyframe
 does not have the field yet). A custom shader asset as the transition: `add` its manifest to /assets, then in the next
-operation `add` mapTransitionAssetId on the keyframe (topic "assets"). Use one or two style changes per
+operation `add` mapTransitionAssetId on the keyframe ([assets.md](assets.md)). Use one or two style changes per
 video, at a scene change, not on every keyframe.
 
 ## Effects
 
-Use topic "recipes" for the executable patches behind each look:
+Use [recipes.md](recipes.md) for the executable patches behind each look:
 
 - Dark satellite stage: R01.
 - Neon route with a bright head and traveller: R02.

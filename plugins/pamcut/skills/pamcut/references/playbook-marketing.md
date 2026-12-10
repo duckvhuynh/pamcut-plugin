@@ -1,7 +1,7 @@
 Playbook: Marketing và thuyết trình (business maps and presentations)
 For marketing teams, sales managers and anyone presenting numbers by place: quarterly results by province, branch and
 dealer networks, store openings, campaign reach. Adapts the comparison and data habits of the reference videos to
-business data; cards V.. are in topic "viral-patterns", recipes R.. in topic "recipes".
+business data; cards V.. are in [viral-patterns.md](viral-patterns.md), recipes R.. in [recipes.md](recipes.md).
 
 ## Who watches and what they need
 
@@ -27,7 +27,7 @@ a time; in a meeting the clip loops behind the speaker, so it must read without 
 ## M1 — Numbers by region: số liệu theo tỉnh, vùng, quốc gia
 
 Two forms:
-- Choropleth or values on regions: addDataset with the user's table, then addDataLayer (topic "operations"); or the
+- Choropleth or values on regions: addDataset with the user's table, then addDataLayer ([operations.md](operations.md)); or the
   scene "Trình diễn dữ liệu" with the user's table mapped onto it.
 - Region by region: light each region in turn (R47) with its figure (R20), a wide reset between groups (V21); bars on
   the ground (R24) or a chart layer (addChartLayer) for shares; a threshold line (R38) for a target.

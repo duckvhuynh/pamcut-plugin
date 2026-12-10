@@ -224,7 +224,7 @@ Values by input type (a value of the wrong shape is refused with TEMPLATE_VALUES
 
 ### addNarration
 
-New narration layer read from exactly one of script (plain text, split into sentences) or srt (SubRip cues, kept at their times), at most 1 MiB of UTF-8, like a script file dropped in the editor. A script layer starts at atFrame (default 0); an SRT layer starts at 0 (atFrame is refused). The video grows to fit the narration. voice {engine: vieneu or kokoro, id} takes an id from narration_voices (default id "default"); style natural, news or story sets speed and the pause between sentences; speed 0.7-1.5 overrides it; captions merges over the defaults: mode off, sentence, karaoke (default), highlight, reveal or word, rect {x, y, width, height} (0-1 of the frame), fontFamily, fontSize, fontWeight, color, highlightColor, background none, box or shadow, backgroundColor, align, maxLines 1-3. Text only: the audio comes from narration_generate. id (your new UUID) lets later operations refer to it.
+New narration layer read from exactly one of script (plain text, split into sentences) or srt (SubRip cues, kept at their times), at most 1 MiB of UTF-8, like a script file dropped in the editor. A script layer starts at atFrame (default 0); an SRT layer starts at 0 (atFrame is refused). The video grows to fit the narration. voice {engine: vieneu or kokoro, id} takes engine and voiceId from catalog_list kind voice (default id "default"); style natural, news or story sets speed and the pause between sentences; speed 0.7-1.5 overrides it; captions merges over the defaults: mode off, sentence, karaoke (default), highlight, reveal or word, rect {x, y, width, height} (0-1 of the frame), fontFamily, fontSize, fontWeight, color, highlightColor, background none, box or shadow, backgroundColor, align, maxLines 1-3. Text only: the audio is generated separately ([narration.md](narration.md)). id (your new UUID) lets later operations refer to it.
 
 ```json
 {"op":"addNarration","script":"Xin chào Hà Nội. Hôm nay chúng ta đi dạo quanh hồ Gươm.","voice":{"engine":"vieneu","id":"default"},"style":"story","captions":{"mode":"word","fontSize":60},"atFrame":30,"id":"11111111-1111-4111-8111-111111111111"}
@@ -240,7 +240,7 @@ Same from SRT cues.
 
 ### updateNarration
 
-Edit a narration layer like its panel: voice, style, speed and captions (merged over the current ones), and/or a new script or srt that replaces every sentence (an SRT moves the layer to frame 0). A new script drops the generated audio; its file is deleted after the save, so run narration_generate again. Not a narration layer: LAYER_TYPE_MISMATCH; locked: LAYER_LOCKED.
+Edit a narration layer like its panel: voice, style, speed and captions (merged over the current ones), and/or a new script or srt that replaces every sentence (an SRT moves the layer to frame 0). A new script drops the generated audio; its file is deleted after the save, so the audio must be generated again ([narration.md](narration.md)). Not a narration layer: LAYER_TYPE_MISMATCH; locked: LAYER_LOCKED.
 
 ```json
 {"op":"updateNarration","layerId":"11111111-1111-4111-8111-111111111111","script":"Câu mới thứ nhất. Câu mới thứ hai.","speed":1.1,"captions":{"mode":"highlight"}}
@@ -248,7 +248,7 @@ Edit a narration layer like its panel: voice, style, speed and captions (merged 
 
 ### setSpatialPlacement
 
-Set one layer's explicit placement with validated settings, preserving dormant layouts. The layer or its group must be unlocked. Modes and complete settings are documented in reference_get topic spatial-media. Incompatible layer/mode pairs fail with SPATIAL_PLACEMENT_INVALID and the patch remains atomic.
+Set one layer's explicit placement with validated settings, preserving dormant layouts. The layer or its group must be unlocked. Modes and complete settings are documented in [spatial-media.md](spatial-media.md). Incompatible layer/mode pairs fail with SPATIAL_PLACEMENT_INVALID and the patch remains atomic.
 
 ```json
 {"op":"setSpatialPlacement","layerId":"11111111-1111-4111-8111-111111111111","placement":"site-ring","settings":{"siteRing":{"enabled":true,"radiusXMeters":100,"radiusYMeters":60,"altitudeMeters":100,"bearingDeg":0,"tiltDeg":30,"rollDeg":0,"color":"#22D3EE","widthPx":2}}}
@@ -266,7 +266,7 @@ Put a ready asset of this project (from assets_complete, assets_import_url or as
 
 ### bindLayerToTrack
 
-Glue a polygon, route, map-placed image, map-placed text or callout to a track the user made in the editor (list them with document_get sections ["tracks"]; tracks cannot be created and cameras cannot be solved over MCP). videoLayerId defaults to the screen clip of the track's video that overlaps the layer most; outsideRange is hide (default) or hold. Coordinates are never converted. The layer or its group must be unlocked. See reference_get topic tracking.
+Glue a polygon, route, map-placed image, map-placed text or callout to a track the user made in the editor (list them with document_get sections ["tracks"]; tracks cannot be created and cameras cannot be solved over MCP). videoLayerId defaults to the screen clip of the track's video that overlaps the layer most; outsideRange is hide (default) or hold. Coordinates are never converted. The layer or its group must be unlocked. See [tracking.md](tracking.md).
 
 - Planar track (`kind: "planar"`): mode defaults to plane for polygons, routes and images and screen-label for text and callouts; frame defaults to reference, where the layer's [lng, lat] slots already hold reference-image [u, v] in 0-1 (u right, v down); geo needs the track's geoCalibration.
 - Camera track (`kind: "camera"`): mode is world. frame defaults to geo when the header has a registration: real [lng, lat], altitudes in metres above the registration origin. Without one it is local: ground-frame [x, y] of the solve. An image stands upright with `upright {position, altitudeMeters, heightMeters, widthMeters?, bearing}` given in this operation (the image goes to map placement without corners), or lies on the ground with four geoCorners. Text binds with textPlacement map (a label at mapText.position), map-flat (lying on the ground) or map-upright (standing on the ground). `occlusion` is `auto` (the default: the layer hides where one of the track's `occluders` is in front of it) or `off` (always drawn over the footage); binding the layer again to the same track without it keeps the mode it had (binding it to another track starts from `auto`). Planar tracks have no occluders (TRACK_OCCLUSION_UNSUPPORTED).
@@ -339,18 +339,7 @@ Remove a layer's track binding. Its coordinates stay as stored (still [u, v] for
 - STORAGE_QUOTA_EXCEEDED: The project's or account's storage quota is full (assets not in the document count too). Call assets_list, then assets_delete the assets with inDocument false that you do not need, and retry; if every asset is in use, ask the user which media to remove.
 - ASSET_IN_USE: assets_delete refuses an asset the document still uses, or one a video export is using. Remove the layers (or the font or shader fields) that use it with document_patch, then delete it; or wait for the export to finish.
 - ASSET_NOT_FOUND: Unknown asset id, an asset of another project, or one already deleted. List the project's assets with assets_list.
-- NARRATION_CHANGED: The narration layer changed while the audio was being made. Read the project again and run narration_generate again.
-- NARRATION_JOB_ACTIVE: A narration_generate is already running for this user. Poll narration_get with the narrationJobId in the error, then retry.
-- NARRATION_JOB_NOT_FOUND: Unknown or expired (24 h) narrationJobId. Call narration_generate again.
-- NARRATION_TIMEOUT: The generation ran over its time limit and nothing was saved. Call narration_generate again: sentences the voice service already made usually come from its cache and are not charged again. If it times out again, split the script over several narration layers.
-- NARRATION_ABANDONED: The generation was interrupted (server restart). Call narration_generate again.
-- NARRATION_TOO_LONG: The audio is over 20 MiB. Split the script over several narration layers.
 - DOCUMENT_INVALID: The result would exceed the cloud document limits. Remove content or split the video.
-- TTS_DISABLED: The text-to-speech service is turned off. Tell the user.
-- TTS_QUOTA_EXCEEDED: The daily character quota is used up. Retry after retryAfterSeconds (daily reset at UTC midnight); check chars.remaining in narration_voices.
-- TTS_RATE_LIMITED / TTS_BUSY: The voice service is limiting or busy. Retry after retryAfterSeconds.
-- TTS_UNAVAILABLE: The voice service is down or at capacity. Retry after retryAfterSeconds: a short wait (about 30 s) for an outage, until the UTC daily reset when its daily capacity is used up.
-- TTS_VOICE_UNKNOWN: The voice is not available. Pick {engine, id} from narration_voices.
 - ROUTE_INVALID: addRoute needs exactly one of waypoints or placeIds.
 - ROUTE_TOO_LONG: Two consecutive points are more than 950 km apart (extra maxLegKm, leg). Add an intermediate stop.
 - ROUTE_NOT_FOUND / ROUTE_PROFILE_UNAVAILABLE: The routing service has no such road route. ROUTE_TOO_COMPLEX: the road geometry is far too large (over 200 000 points). Change the points or use profile manual or flight.
@@ -373,7 +362,7 @@ Remove a layer's track binding. Its coordinates stay as stored (still [u, v] for
 - TEMPLATE_NOT_PROJECT: projects_create needs a whole-project template. Create a project, then insertTemplate.
 - TEMPLATE_IS_PROJECT: insertTemplate refuses a whole-project template. Use projects_create with templateId.
 - TEMPLATE_VALUES_INVALID: values do not match the template's inputs. Check their ids and types.
-- PROJECT_LIMIT_REACHED: The user has 20 projects; the error lists them. Reuse one or ask the user to delete one.
+- PROJECT_LIMIT_REACHED: The user has reached their plan's project limit (maxCloudProjects); the error lists their projects. Reuse one, ask the user to delete one, or tell them a higher plan allows more.
 - RATE_LIMITED: Too many calls or a provider quota is used up. Wait, then retry.
 
 ## Common validation errors
@@ -388,7 +377,7 @@ Common fixes (the PATCH_INVALID forms below come from JSON Patch values and upda
 - A route's reveal must sit inside its clip (startFrame <= reveal.startFrame < reveal.endFrame <= endFrame), error custom at /layers/<i>/reveal. retimeLayer keeps it inside; when you set startFrame, endFrame or reveal with updateLayer or JSON Patch, set all of them.
 - Common custom errors: at /layers/<i>/endFrame "Khoảng clip không hợp lệ." (the clip ends before it starts or after the video; use retimeLayer or fitDuration), at /layers/<i>/rect "Đối tượng vượt khung hình." (a text box outside the frame; rect x, y, width and height are 0-1 of the frame and x + width, y + height must stay within 1), at /camera/keyframes/<i>/frame "Camera cần mốc 0..." (camera keyframes must start at frame 0, increase and stay inside the duration).
 - Ids of map styles, transitions, fonts and presets are exact catalog_list ids: "night" for a map style is invalid_enum_value; use "navigation-night" or "dark".
-- A high-level operation with a wrong type or out-of-range value (for example setCameraKeyframe center ["105.85", "21.03"], frame 74.5, or addLayer position [21.03, 105.85]) is refused before anything runs, with "Input validation error: Invalid arguments for tool document_patch: operations.<i>: Invalid input". Compare it with the operation's example above.
+- A high-level operation with a wrong type or out-of-range value (for example setCameraKeyframe center ["105.85", "21.03"], frame 74.5, or addLayer position [21.03, 105.85]) is refused before anything runs with "Input validation error: Invalid arguments for tool document_patch", naming the field inside the operation, for example `operations.3.frame: Invalid input: expected int, received number` or `operations.1.captions.rect: Unrecognized key: "rotation"` (captions.rect takes only x, y, width and height). A misspelt op is `operations.<i>.op: Unknown op` with the list of ops. Fix that field and compare the operation with its example above.
 
 ## Warnings
 

@@ -1,7 +1,7 @@
 Playbook: Bất động sản (real estate)
 For agents, developers and brokers who want buyers to see where a property is, what is around it and how to get
 there, before they visit. Learned mostly from 141 viral property-location videos; cards V.. are in topic
-"viral-patterns", recipes R.. in topic "recipes".
+"viral-patterns", recipes R.. in [recipes.md](recipes.md).
 
 ## Who watches and what they need
 
@@ -19,7 +19,7 @@ which land exactly, and what it looks like. The reference videos answer in exact
   a red hero pin, one saturated hue reserved for the project.
 - Text in the user's language; a short title, the project name and one figure per beat at most.
 - Ending: back on the lot (V10), then an optional contact or CTA card. The caveat card is required whenever a price,
-  area, legal status, planning or an investment claim appears (topic "social-explainer", Section 7).
+  area, legal status, planning or an investment claim appears ([social-explainer.md](social-explainer.md), Section 7).
 
 ## Ask for (only what the request leaves out)
 
@@ -28,12 +28,12 @@ which land exactly, and what it looks like. The reference videos answer in exact
 - The amenities and hubs to show, in the order the user cares about (school, hospital, park, mall, metro, airport...).
 - Any figure (price, m², distance, minutes, number of units) with its source, and the project's status (approved,
   under construction, proposed). Never fill these in.
-- The logo, photos or renders, and drone footage, if they want them (topic "assets"; footage needs a track, E6).
+- The logo, photos or renders, and drone footage, if they want them ([assets.md](assets.md); footage needs a track, E6).
 - The channel (frame) and the contact line for the end card.
 
 ## E1 — Location: giới thiệu vị trí dự án
 
-30 s, 9:16 (scale with topic "social-explainer", Section 1):
+30 s, 9:16 (scale with [social-explainer.md](social-explainer.md), Section 1):
 | Beat | Time | Build | Cards |
 | --- | --- | --- | --- |
 | Hook | 0–3 s | flyIn from the city to the site with the project name, or the outline flashing on a clean plate | V03, V04 |
@@ -55,11 +55,11 @@ When the request stresses a metro line, an expressway, a bridge or an airport ne
 supporting beat of E1: show it on the quiet base, then lead it to the site (V12). A routed drive uses addRoute with
 a driving profile; a planned line is dashed (R23) and labelled "Dự kiến" with its source; a straight spoke is
 illustrative (V13). Travel times come only from the user or a cited source. When the line itself is the subject
-(its length, budget, schedule), switch to topic "playbook-planning" P1.
+(its length, budget, schedule), switch to [playbook-planning.md](playbook-planning.md) P1.
 
 ## E3 — Region: khu vực, quận, phường quanh dự án
 
-The district or new ward as the stage: addRegion (vn-current; see topic "social-explainer" Section 0 for wards merged
+The district or new ward as the stage: addRegion (vn-current; see [social-explainer.md](social-explainer.md) Section 0 for wards merged
 in 2025), ground name, then the project pin inside. Use V09 if several districts are shown in turn.
 
 ## E4 — Planning and phases: tiến độ, phân kỳ
@@ -76,7 +76,7 @@ nearest metro), a caveat card.
 
 ## E6 — Footage: đồ họa trên video flycam
 
-The user films the site; graphics glued to the footage need a track they make in the editor (topic "tracking":
+The user films the site; graphics glued to the footage need a track they make in the editor ([tracking.md](tracking.md):
 "Bám vào mặt phẳng" for an outline or logo on the ground, "Bám camera 3D" for upright text and labels with
 parallax). Ask for the track; never claim one that document_get sections ["tracks"] does not list. Footage is its
 own chapter between map chapters (V22).
@@ -92,4 +92,4 @@ isochrone, a spoke is not a road. "Tiện ích trong bán kính 2 km" is fine wh
 - The lot is on screen and still for at least 2 s; it is the same polygon at the start and the end.
 - Labels do not cover the parcel; facts cards sit opposite the selection or over water (V19).
 - Every number on screen has a source line or was given by the user; projected values carry "Dự kiến".
-- The caveat card is readable for its whole hold (topic "social-explainer", Section 7).
+- The caveat card is readable for its whole hold ([social-explainer.md](social-explainer.md), Section 7).

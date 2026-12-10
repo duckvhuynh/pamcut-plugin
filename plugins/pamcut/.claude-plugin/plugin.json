@@ -1,7 +1,7 @@
 {
   "name": "pamcut",
   "displayName": "Pamcut",
-  "version": "0.1.0+774b3d18",
+  "version": "0.1.0+dd84aa03",
   "description": "Make and edit Pamcut map videos through the Pamcut MCP server.",
   "author": {
     "name": "Pamcut",
